@@ -4,7 +4,7 @@ A minimal drawing app built with vanilla JavaScript. Draw with a mouse, a finger
 
 ## Live demo
 
-To be completed after deployment: <GitHub Pages link>
+ <https://rio0512.github.io/doodle-canvas/>
 
 ## Technologies
 
